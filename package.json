@@ -1,0 +1,24 @@
+{
+  "name": "simple-lib",
+  "version": "1.0.0",
+  "description": "A simple JavaScript utility library for demonstration purposes.",
+  "main": "index.obf.js",
+  "scripts": {
+    "obfuscate": "javascript-obfuscator index.js --output index.obf.js --compact true --control-flow-flattening true --string-array true"
+  },
+  "keywords": [
+    "utility",
+    "fee",
+    "greet",
+    "sum",
+    "obfuscation-example"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "javascript-obfuscator": "^4.0.0"
+  },
+  "dependencies": {
+    "simple-lib": "github:rofirezkin/simple-lib"
+  }
+}
